@@ -1,9 +1,14 @@
 Welcome to the 360View wiki!
 
+Check out some awesome 360 view of our neighborhood:
 
 [360 View of City Amphitheater](https://www.chesterfield.mo.us/cmss_files/360.html?image=1032)
-
 
 [360 View of City Hall](https://www.chesterfield.mo.us/cmss_files/360.html?image=1030)
 
 [360 View of River Edge Park](https://www.chesterfield.mo.us/cmss_files/360.html?image=0539&zoom=80)
+
+
+Google Street View app is used to take the full 360 view of the locations.
+Those image can be readily uploaded to FB to see 360 pics there.
+So I used three.js to render those images to our servers.
