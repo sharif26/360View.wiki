@@ -11,4 +11,4 @@ Check out some awesome 360 view of our neighborhood:
 
 Google Street View app is used to take the full 360 view of the locations.
 Those image can be readily uploaded to FB to see 360 pics there.
-I used three.js to render those images to the servers.
+I used three.js to render those images to any browser.
